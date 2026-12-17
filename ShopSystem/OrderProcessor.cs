@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -7,9 +7,9 @@ namespace ShopSystem
     public class OrderProcessor
     {
         private readonly IInventoryService _inventoryService;
-        private readonly DiscountCalculator _discountCalculator;
+        private readonly IDiscountCalculator _discountCalculator;
 
-        public OrderProcessor(IInventoryService inventoryService, DiscountCalculator discountCalculator)
+        public OrderProcessor(IInventoryService inventoryService, IDiscountCalculator discountCalculator)
         {
             _inventoryService = inventoryService;
             _discountCalculator = discountCalculator;

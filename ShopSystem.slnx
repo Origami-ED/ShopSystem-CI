@@ -5,4 +5,5 @@
   </Folder>
   <Project Path="ShopSystem.Tests/ShopSystem.Tests.csproj" />
   <Project Path="ShopSystem/ShopSystem.csproj" />
+  <Project Path="ShopSystem.Performance/ShopSystem.Performance.csproj" />
 </Solution>
