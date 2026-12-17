@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace ShopSystem
 {
-    public class DiscountCalculator
+    public class DiscountCalculator : IDiscountCalculator
     {
         public decimal CalculateDiscount(decimal totalAmount)
         {
